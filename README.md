@@ -25,6 +25,7 @@
 
 **Кросс., проекты с поддержкой WDTT**: 
 - Windows & Linux & MacOS порт - [luminescq/pwdtt](https://github.com/luminescq/PWDTT)
+- Прекрасный альтернативный универсальный форк csqtt хаб: https://github.com/SanityProtocol/swg-panel
 - IOS совместимый клиент - [anton48/vk-turn-proxy-ios](https://github.com/anton48/vk-turn-proxy-ios)
 
 > [!WARNING]
